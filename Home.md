@@ -20,3 +20,14 @@ for (id obj in myArray) {
     }
 }
 
+
+``
+NSArray *myColors;
+int i;
+int count;
+
+myColors = [NSArray arrayWithObjects: @"Red", @"Green", @"Blue", @"Yellow", nil];
+count = [myColors count];
+
+for (i = 0; i < count; i++)
+        NSLog (@"Element %i = %@", i, [myColors objectAtIndex: i]);
