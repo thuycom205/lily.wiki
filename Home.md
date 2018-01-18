@@ -8,12 +8,12 @@
 `myStandardArray = [NSArray arrayWithArray:myMutableArray];`
 ***
 
-`for (id obj in myArray) {`
-    `// Generic things that you do to objects of *any* class go here.`
+for (id obj in myArray) {
+    // Generic things that you do to objects of *any* class go here.
 
-    `if ([obj isKindOfClass:[NSString class]]) {`
-        `// NSString-specific code.`
-    `} else if ([obj isKindOfClass:[NSNumber class]]) {`
-        `// NSNumber-specific code.`
-    `}`
-`}`
+    if ([obj isKindOfClass:[NSString class]]) {
+        // NSString-specific code.
+    } else if ([obj isKindOfClass:[NSNumber class]]) {
+        // NSNumber-specific code.
+    }
+}
