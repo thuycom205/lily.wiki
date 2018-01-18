@@ -22,12 +22,12 @@ https://stackoverflow.com/questions/43635200/how-to-create-radio-buttons-in-obje
 
 
 
-NSArray *myColors;
-int i;
-int count;
+{{{NSArray *myColors;}}}
+{{{int i;}}}
+{{{int count;}}}
 
-myColors = [NSArray arrayWithObjects: @"Red", @"Green", @"Blue", @"Yellow", nil];
-count = [myColors count];
+{{{myColors = [NSArray arrayWithObjects: @"Red", @"Green", @"Blue", @"Yellow", nil];}}}
+{{{count = [myColors count];}}}
 
-for (i = 0; i < count; i++)
-        NSLog (@"Element %i = %@", i, [myColors objectAtIndex: i]);
+{{{for (i = 0; i < count; i++)}}}
+{{{        NSLog (@"Element %i = %@", i, [myColors objectAtIndex: i]);}}}
