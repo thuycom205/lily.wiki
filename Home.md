@@ -1,3 +1,5 @@
+## How to make the radio box and checkbox
+https://stackoverflow.com/questions/43635200/how-to-create-radio-buttons-in-objective-c
 ## MutableArray
 
 `NSMutableArray *myNewArray = [[NSMutableArray alloc]init];`
@@ -17,3 +19,4 @@ for (id obj in myArray) {
         // NSNumber-specific code.
     }
 }
+
